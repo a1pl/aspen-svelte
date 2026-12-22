@@ -472,7 +472,7 @@
       <div class="absolute inset-0 flex items-center justify-center">
         <div
           use:svelteTilt={{ max: 15, perspective: 1000, scale: 1.03, speed: 400, glare: true, "max-glare": 0.3 }}
-          class="px-10 py-8 bg-ef-bg-deep border-2 border-ef-text-dim rounded-2xl shadow-2xl text-ef-text flex flex-col items-center gap-6"
+          class="px-10 py-8 bg-ef-bg-deep border-2 border-ef-accent rounded-2xl shadow-2xl text-ef-text flex flex-col items-center gap-6"
         >
           <h1 class="text-5xl font-bold tracking-tight text-ef-accent">aspen</h1>
           <form onsubmit={(e) => { e.preventDefault(); submitSearch(); }} class="flex gap-2 w-80">
@@ -488,7 +488,7 @@
             >go</button>
           </form>
           <button
-            class="flex items-center gap-2 px-5 py-2.5 bg-ef-bg border-2 border-ef-text-dim text-ef-text-dim rounded-xl hover:border-ef-accent hover:text-ef-accent font-medium transition-colors"
+            class="flex items-center gap-2 px-5 py-2.5 bg-ef-bg border-2 border-ef-accent text-ef-text-dim rounded-xl hover:border-ef-accent hover:text-ef-accent font-medium transition-colors"
             onclick={openGamesTab}
           >
             <i class="fa-solid fa-gamepad text-lg"></i>
